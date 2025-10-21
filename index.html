@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LA BIBLIOTECA DE LOS SECRETOS DE VILLAPAZ</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{ --fg:#0d0d0d; --fg-contrast:#ffffff; --btn-bg:rgba(255,255,255,0.18); --btn-bg-hover:rgba(255,255,255,0.3); --btn-text:#ffffff; --shadow:0 10px 30px rgba(0,0,0,0.25); --radius:16px; --title-max:980px; }
+    *{box-sizing:border-box;} html,body{height:100%;margin:0;}
+    body{font-family:"Poppins",system-ui,-apple-system,Segoe UI,Roboto,Arial; color:var(--fg-contrast);
+      background:radial-gradient(1200px 800px at 10% 10%,#ff7a18 0%,rgba(255,122,24,0) 40%),
+                  radial-gradient(1400px 900px at 90% 20%,#6a00ff 0%,rgba(106,0,255,0) 45%),
+                  linear-gradient(135deg,#00c6ff 0%,#0072ff 35%,#ff0080 70%,#ff8c00 100%);
+      min-height:100%; display:grid; grid-template-rows:1fr auto;}
+    main{display:grid;place-items:center;padding:clamp(24px,4vw,64px);text-align:center;}
+    .title-wrap{max-width:var(--title-max);backdrop-filter:blur(6px);background:rgba(0,0,0,0.25);border:1px solid rgba(255,255,255,0.25);border-radius:var(--radius);padding:clamp(16px,4vw,40px);box-shadow:var(--shadow);}
+    h1{font-weight:800;line-height:1.1;font-size:clamp(28px,5vw,54px);margin:0 0 12px 0;text-transform:uppercase;}
+    .subtitle{font-size:clamp(16px,3.2vw,22px);font-weight:600;opacity:0.95;margin:0;}
+    .center-photo{ display:block; width:min(90%, 620px); max-width:100%; height:auto; margin: clamp(14px, 3.5vw, 22px) auto 0; border-radius: 16px; border: 2px solid rgba(255,255,255,0.35); box-shadow: 0 10px 24px rgba(0,0,0,0.25); }
+    nav.bottom-nav{position:sticky;bottom:0;width:100%;background:linear-gradient(to top,rgba(0,0,0,0.55),rgba(0,0,0,0.25),transparent);padding:14px clamp(12px,4vw,28px);backdrop-filter:blur(4px);} 
+    .btn-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:clamp(8px,2vw,14px);max-width:1200px;margin:0 auto;}
+    @media (max-width:900px){.btn-grid{grid-template-columns:repeat(3,1fr);} }
+    @media (max-width:560px){.btn-grid{grid-template-columns:repeat(2,1fr);} }
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 12px;min-height:52px;border-radius:var(--radius);border:1px solid rgba(255,255,255,0.35);background:var(--btn-bg);color:var(--btn-text);text-decoration:none;font-weight:700;letter-spacing:.2px;}
+  </style>
+</head>
+<body>
+  <main role="main">
+    <section class="title-wrap" aria-labelledby="site-title">
+      <h1 id="site-title">LA BIBLIOTECA DE LOS SECRETOS DE VILLAPAZ</h1>
+      <p class="subtitle" aria-label="Lema">Leer s+k leer</p>
+      <img class="center-photo" src="https://upload.wikimedia.org/wikipedia/commons/d/de/Evstafiev-bosnia-cello.jpg" alt="Foto central del proyecto" loading="lazy" />
+    </section>
+  </main>
+  <nav class="bottom-nav" aria-label="Navegación por etapas">
+    <div class="btn-grid">
+      <a class="btn" href="infantil.html">Infantil</a>
+      <a class="btn" href="primer-ciclo.html">1º Ciclo</a>
+      <a class="btn" href="segundo-ciclo.html">2º Ciclo</a>
+      <a class="btn" href="quinto-primaria.html">5º de primaria</a>
+      <a class="btn" href="sexto-primaria.html">6º de primaria</a>
+    </div>
+  </nav>
+</body>
+</html>
